@@ -1,0 +1,9 @@
+Counts: numbers of T cells, Treg, and HLA-DR+ (CLA+) Treg in Patient vs Healthy.
+Embeddings: UMAP/TSNE of T cells, Treg, and HLA-DR+ Treg colored by Patient vs Healthy.
+Markers: dot plots for Treg and HLA-DR+ Treg core functional and state markers.
+Function scores: violin plots for core suppressive, cytokine suppressive, adenosine axis, and stability-minus-plasticity scores.
+Subtypes: rTreg, aTreg, tissue-repair Treg, IFN-high Treg; pathway module comparisons within each subtype.
+DEG: top differentially expressed genes per subtype (Patient vs Healthy).
+Contact-dependent suppression: heatmap of Treg ligands (CTLA4/LAG3/TIGIT/PDCD1/HAVCR2/ICOS/OX40/GITR) and receptor expression in APC/macrophage/immune/fibro cells.
+Cytotoxic-like: comparison of GZMB/PRF1/NKG7 composite score in Treg.
+Pathology correlation: correlations between Treg suppressive score and modules of macrophage inflammation/fibrosis, DC antigen presentation, fibroblast ECM, and effector T inflammation.

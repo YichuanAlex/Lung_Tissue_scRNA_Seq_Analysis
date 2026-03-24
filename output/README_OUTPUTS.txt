@@ -1,0 +1,1 @@
+All figures and tables were generated in ASCII-safe English for manuscript-style reporting.

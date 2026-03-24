@@ -1,0 +1,7 @@
+path	exists	size
+/Users/jiangzixi/Downloads/肺组织分析/dataset/features.tsv/barcodes.tsv	True	96444
+/Users/jiangzixi/Downloads/肺组织分析/dataset/features.tsv/barcodes.tsv.gz	True	26880
+/Users/jiangzixi/Downloads/肺组织分析/dataset/features.tsv/features.tsv	True	1479171
+/Users/jiangzixi/Downloads/肺组织分析/dataset/features.tsv/features.tsv.gz	True	333437
+/Users/jiangzixi/Downloads/肺组织分析/dataset/features.tsv/matrix.mtx	True	222382278
+/Users/jiangzixi/Downloads/肺组织分析/dataset/features.tsv/matrix.mtx.gz	True	66294372

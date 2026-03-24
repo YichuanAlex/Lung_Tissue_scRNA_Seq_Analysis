@@ -1,0 +1,24 @@
+Figure: Treg cell counts in BALF and Blood. Bar plot shows the number of CD4+ FOXP3+ cells per tissue. Values above bars indicate counts.
+Figure: UMAP of BALF Treg clusters. Each point is a cell; color denotes data-driven clusters obtained by k-means on PCA. Axes are UMAP1 and UMAP2.
+Figure: UMAP of Blood Treg clusters. Same as above for blood.
+Figure: Clone size spectrum with smooth trend (BALF and Blood). Scatter on log10 axes with a moving-average smooth (red) and a dashed line at size=1 dividing non-clonal from clonal.
+Figure: BALF Treg functional markers. Dot size encodes the percentage of cells expressing a gene within a cluster; color encodes average log1p-normalized expression.
+Figure: BALF Treg chemokines and homing receptors. Encoding as above.
+Figure: BALF Treg cytokines. Encoding as above.
+Figure: Blood Treg functional markers. Encoding as above.
+Figure: Blood Treg chemokines and homing receptors. Encoding as above.
+Figure: Blood Treg cytokines. Encoding as above.
+Figure: Heatmap of identical TCR pairs across tissues. Matrix counts cell pairs sharing the same clonotype within and across BALF/Blood.
+Figure: Scatter of clusters by clonal fraction vs shared-clone fraction. Each point is a Treg cluster.
+Figure: Gene-set boxplots (CAMs, Focal adhesion, Leukocyte transendothelial migration, Actin cytoskeleton) across clusters in BALF and in Blood.
+Figure: BALF Treg clonotype size distribution. Scatter on log10 scales; x= cells per clonotype; y= number of clonotypes.
+Figure: Blood Treg clonotype size distribution. Same as above for blood.
+Figure: Expansion among shared Treg clonotypes. Bars show the percentage of shared clonotypes that are expanded (size>1) in each tissue.
+Figure: Expansion among shared CLA+ Treg clonotypes. Same as above for CLA+ Tregs.
+Figure: Lung dataset Treg counts. Bar plot of CD4+ FOXP3+ cells in the merged lung dataset.
+Figure: Lung Treg UMAP clusters. Clusters identified by k-means on PCA.
+Figure: Lung Treg functional markers dot plot.
+Figure: Lung Treg chemokines and homing receptors dot plot.
+Figure: Lung Treg cytokines dot plot.
+Table: Treg BALF vs Blood similarity. Jaccard index=0.009; Morisita-Horn index=0.150; BALF clones=35; Blood clones=82; Shared=1.
+Table: CLA+ Treg BALF vs Blood similarity. Jaccard index=0.011; Morisita-Horn index=0.184; BALF clones=30; Blood clones=58; Shared=1.

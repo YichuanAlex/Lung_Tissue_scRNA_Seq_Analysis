@@ -1,0 +1,7 @@
+barcode	tcell	treg	cla_treg	cd4_eff	cd8_eff	group	subtype
+ACCAAACCAGAATTCC-1	1	1	1	0	0	Patient	IFN_high_Treg
+AGGGTGATCAGCTTCC-1	1	1	0	0	0	Healthy	aTreg
+GGGTGAACATCCCGTT-1	1	1	0	0	0	Healthy	aTreg
+TAGGTTGAGACAACTA-1	1	1	1	0	0	Healthy	aTreg
+TGTCCTGGTATGCGTT-1	1	1	1	0	0	Healthy	tissue_repair_Treg
+TTTCGATCACGTGAGA-1	1	1	0	0	0	Patient	aTreg

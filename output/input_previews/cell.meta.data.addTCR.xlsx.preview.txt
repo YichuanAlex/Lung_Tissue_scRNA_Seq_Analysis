@@ -1,0 +1,1 @@
+COLUMNS: Cell_Barcode, orig.ident, nCount_RNA, nFeature_RNA, seurat_clusters, clonotype_id, frequency, proportion, cdr3s_aa, cdr3s_nt, Freq_seurat_filt

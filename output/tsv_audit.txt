@@ -1,0 +1,6 @@
+Treg_shared_clonotypes_BALF_vs_Blood.tsv	shape=(1, 5)	zeros=2	nonnull=5
+CLA_Treg_shared_clonotypes_BALF_vs_Blood.tsv	shape=(1, 5)	zeros=2	nonnull=5
+TCR_similarity_metrics.tsv	shape=(2, 6)	zeros=0	nonnull=12
+merged_cells_metadata.tsv	shape=(24105, 10)	zeros=106237	nonnull=222392
+Lung_Treg_metadata.tsv	shape=(6, 7)	zeros=6	nonnull=42
+input_catalog.tsv	shape=(11, 4)	zeros=0	nonnull=44
